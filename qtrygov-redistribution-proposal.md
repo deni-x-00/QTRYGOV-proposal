@@ -34,17 +34,17 @@ The remaining **144 QTRYGOV** are rightfully held by the current account and sho
 
 This proposal therefore applies only to the **442 QTRYGOV** affected by the accelerated inactivity threshold and does not request any action regarding the remaining **144 QTRYGOV**.
 
-## Future Prevention
-
-If this proposal is approved and the redistribution is completed, the **QTRY team** will submit a separate proposal to update the **QTRY Smart Contract**.
-
-That proposal will increase the inactivity threshold from **5,000,000 ticks** to **20,000,000 ticks**, ensuring that future network speed increases do not produce the same unintended loss of governance rights.
-
 If this proposal is approved, **442 QTRYGOV** will be sent to the following wallet (QTRY Game Operator) for further distribution to the original holders:
 
 ```text
 PREDPWEPWIJUXBLWNCGQSHLRUGVCDANPOHCYHKZYAEVIBEAORRAOWFAHXBJJ
 ```
+
+## Future Prevention
+
+If this proposal is approved and the redistribution is completed, the **QTRY team** will submit a separate proposal to update the **QTRY Smart Contract**.
+
+That proposal will increase the inactivity threshold from **5,000,000 ticks** to **20,000,000 ticks**, ensuring that future network speed increases do not produce the same unintended loss of governance rights.
 
 ## Why Vote YES?
 

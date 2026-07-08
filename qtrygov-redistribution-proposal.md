@@ -40,6 +40,12 @@ If this proposal is approved and the redistribution is completed, the **QTRY tea
 
 That proposal will increase the inactivity threshold from **5,000,000 ticks** to **20,000,000 ticks**, ensuring that future network speed increases do not produce the same unintended loss of governance rights.
 
+If this proposal is approved, **442 QTRYGOV** will be sent to the following wallet (QTRY Game Operator) for further distribution to the original holders:
+
+```text
+PREDPWEPWIJUXBLWNCGQSHLRUGVCDANPOHCYHKZYAEVIBEAORRAOWFAHXBJJ
+```
+
 ## Why Vote YES?
 
 - Restore governance rights to the original **QTRYGOV** holders.

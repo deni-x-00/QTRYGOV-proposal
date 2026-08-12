@@ -26,15 +26,15 @@ No additional governance rights are being created. This proposal simply restores
 
 ## Token Scope
 
-The receiving account currently holds **586 QTRYGOV**.
+The receiving account currently holds **588 QTRYGOV**.
 
-Out of this amount, **442 QTRYGOV** were transferred as a result of the current inactivity rule and are requested to be returned to their original holders.
+Out of this amount, **444 QTRYGOV** were transferred as a result of the current inactivity rule and are requested to be returned to their original holders.
 
 The remaining **144 QTRYGOV** are rightfully held by the current account and should remain untouched.
 
-This proposal therefore applies only to the **442 QTRYGOV** affected by the accelerated inactivity threshold and does not request any action regarding the remaining **144 QTRYGOV**.
+This proposal therefore applies only to the **444 QTRYGOV** affected by the accelerated inactivity threshold and does not request any action regarding the remaining **144 QTRYGOV**.
 
-If this proposal is approved, **442 QTRYGOV** will be sent to the following wallet (QTRY Game Operator) for further distribution to the original holders:
+If this proposal is approved, **444 QTRYGOV** will be sent to the following wallet (QTRY Game Operator) for further distribution to the original holders:
 
 ```text
 PREDPWEPWIJUXBLWNCGQSHLRUGVCDANPOHCYHKZYAEVIBEAORRAOWFAHXBJJ
@@ -51,7 +51,7 @@ That proposal will increase the inactivity threshold from **5,000,000 ticks** to
 - Restore governance rights to the original **QTRYGOV** holders.
 - Correct an unintended consequence of the Qubic network acceleration.
 - Preserve fairness and trust in the **QTRY governance process**.
-- Ensure that only the affected **442 QTRYGOV** are redistributed, while the rightful **144 QTRYGOV** remain untouched.
+- Ensure that only the affected **444 QTRYGOV** are redistributed, while the rightful **144 QTRYGOV** remain untouched.
 - Support a long-term solution that will prevent this situation from happening again.
 
 Thank you to the **QCap community** and all shareholders for considering this proposal and helping maintain a fair and representative governance system for **QTRY**.
